@@ -71,7 +71,7 @@ fn it_installs_is_recognized_updates_and_is_removed() {
         assert!(beside.starts_with(skill::MARK), "{name} isn't marked");
         assert!(!text.contains(beside.lines().nth(2).unwrap()));
     }
-    assert!(read(&folder.join("programs.md")).contains("https://github.com/giancarlov93/clak"));
+    assert!(read(&folder.join("programs.md")).contains("https://github.com/clakproject/clak"));
 
     // One of them changed or gone: the skill is to update, and updating puts it back.
     std::fs::remove_file(folder.join("calling.md")).unwrap();

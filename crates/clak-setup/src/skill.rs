@@ -412,7 +412,7 @@ A program is whatever is connected to Clak and offers commands. `clak list` name
 
 ## An application without an extension
 
-One can be written: a small plug-in that connects the application to Clak over a local WebSocket and offers its commands. The guide, the protocol and a minimal example in Python, JavaScript, C# and Rust are in Clak's repository: https://github.com/giancarlov93/clak (`docs/extensions.md`, `docs/protocol.md`, `examples/`). Propose it to the user; don't start on your own.
+One can be written: a small plug-in that connects the application to Clak over a local WebSocket and offers its commands. The guide, the protocol and a minimal example in Python, JavaScript, C# and Rust are in Clak's repository: https://github.com/clakproject/clak (`docs/extensions.md`, `docs/protocol.md`, `examples/`). Propose it to the user; don't start on your own.
 "#;
 
 const CALLING: &str = r#"# Clak: calling commands

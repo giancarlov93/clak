@@ -10,16 +10,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/giancarlov93/clak/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/giancarlov93/clak?style=flat-square&label=release&color=2F5BEA"></a>
-  <a href="https://github.com/giancarlov93/clak/actions/workflows/release.yml"><img alt="Release build" src="https://img.shields.io/github/actions/workflow/status/giancarlov93/clak/release.yml?branch=main&style=flat-square&label=build"></a>
-  <a href="https://github.com/giancarlov93/clak/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/giancarlov93/clak/total?style=flat-square&color=2F5BEA"></a>
+  <a href="https://github.com/clakproject/clak/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/clakproject/clak?style=flat-square&label=release&color=2F5BEA"></a>
+  <a href="https://github.com/clakproject/clak/actions/workflows/release.yml"><img alt="Release build" src="https://img.shields.io/github/actions/workflow/status/clakproject/clak/release.yml?branch=main&style=flat-square&label=build"></a>
+  <a href="https://github.com/clakproject/clak/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/clakproject/clak/total?style=flat-square&color=2F5BEA"></a>
   <img alt="Platforms" src="https://img.shields.io/badge/platform-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-555?style=flat-square">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/giancarlov93/clak?style=flat-square&color=555"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/clakproject/clak?style=flat-square&color=555"></a>
   <br>
-  <a href="rust-toolchain.toml"><img alt="Rust version" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgiancarlov93%2Fclak%2Fmain%2Frust-toolchain.toml&query=%24.toolchain.channel&label=Rust&color=000&logo=rust&logoColor=white&style=flat-square"></a>
+  <a href="rust-toolchain.toml"><img alt="Rust version" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fclakproject%2Fclak%2Fmain%2Frust-toolchain.toml&query=%24.toolchain.channel&label=Rust&color=000&logo=rust&logoColor=white&style=flat-square"></a>
   <img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
   <img alt="MCP 2025-11-25" src="https://img.shields.io/badge/MCP-2025--11--25-6E56CF?style=flat-square">
-  <a href="https://github.com/giancarlov93/clak/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/giancarlov93/clak/main?style=flat-square&color=555"></a>
+  <a href="https://github.com/clakproject/clak/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/clakproject/clak/main?style=flat-square&color=555"></a>
 </p>
 
 <p align="center">
@@ -165,7 +165,7 @@ secrets in the keychain on the Mac and with DPAPI on Windows.
 </table>
 
 <p align="center">
-  <a href="https://github.com/giancarlov93/clak/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-latest%20release-2F5BEA?style=for-the-badge"></a>
+  <a href="https://github.com/clakproject/clak/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/badge/Download-latest%20release-2F5BEA?style=for-the-badge"></a>
 </p>
 
 The app sets up what the agents need: the skill that teaches them `clak`, `clak` in the PATH,

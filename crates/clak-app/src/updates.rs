@@ -11,8 +11,8 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 use tauri::{AppHandle, Emitter};
 use tauri_plugin_notification::NotificationExt;
 
-const LATEST: &str = "https://api.github.com/repos/giancarlov93/clak/releases/latest";
-const RELEASES: &str = "https://github.com/giancarlov93/clak/releases/";
+const LATEST: &str = "https://api.github.com/repos/clakproject/clak/releases/latest";
+const RELEASES: &str = "https://github.com/clakproject/clak/releases/";
 /// Turns the checks off, whatever the preference says.
 const OPT_OUT: &str = "CLAK_NO_UPDATE_CHECK";
 const FIRST: Duration = Duration::from_secs(30);
@@ -396,7 +396,7 @@ mod tests {
     fn a_release_needs_a_version_and_a_page_of_clak() {
         let release = json!({
             "tag_name": "v0.3.12",
-            "html_url": "https://github.com/giancarlov93/clak/releases/tag/v0.3.12",
+            "html_url": "https://github.com/clakproject/clak/releases/tag/v0.3.12",
             "draft": false,
             "prerelease": false,
         });
@@ -404,7 +404,7 @@ mod tests {
             release_of(&release),
             Some(Release {
                 version: "0.3.12".into(),
-                url: "https://github.com/giancarlov93/clak/releases/tag/v0.3.12".into(),
+                url: "https://github.com/clakproject/clak/releases/tag/v0.3.12".into(),
             })
         );
         let mut elsewhere = release.clone();

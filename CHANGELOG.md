@@ -182,6 +182,8 @@ So the entries are grouped by `X.Y`:
 
 ### Changed
 
+- Clak's repository moves to [clakproject/clak](https://github.com/clakproject/clak): the
+  releases, the updates Clak looks for and the extension guide are there from this version.
 - A program's commands, in Status: one row per command, with its name and its state as three
   icons to choose from (disabled, ask every time, always approved), each explained on hover.
   A click on the name opens what the command does, what changed since it was approved and
@@ -365,5 +367,5 @@ So the entries are grouped by `X.Y`:
   OpenAPI or by hand, as commands for the agents.
 - The extension protocol, version 1, with examples in Python, JavaScript and C#.
 
-[Unreleased]: https://github.com/giancarlov93/clak/compare/0f6ebde...HEAD
-[0.3]: https://github.com/giancarlov93/clak/commit/0f6ebde
+[Unreleased]: https://github.com/clakproject/clak/compare/0f6ebde...HEAD
+[0.3]: https://github.com/clakproject/clak/commit/0f6ebde
